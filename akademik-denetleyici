@@ -1,0 +1,11 @@
+akademik-denetleyici/
+├── .streamlit/
+│   └── secrets.toml.example
+├── utils/
+│   ├── __init__.py
+│   ├── document_parser.py
+│   ├── citation_checker.py
+│   └── ai_analyzer.py
+├── app.py
+├── requirements.txt
+└── .gitignore
